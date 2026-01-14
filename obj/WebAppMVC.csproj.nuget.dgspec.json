@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\paradaya\\paradaya-fullstack-NET8-Day-2\\paradaya-fullstack-NET8-Day-2\\WebAppMVC.csproj": {}
+  },
+  "projects": {
+    "C:\\paradaya\\paradaya-fullstack-NET8-Day-2\\paradaya-fullstack-NET8-Day-2\\WebAppMVC.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\paradaya\\paradaya-fullstack-NET8-Day-2\\paradaya-fullstack-NET8-Day-2\\WebAppMVC.csproj",
+        "projectName": "WebAppMVC",
+        "projectPath": "C:\\paradaya\\paradaya-fullstack-NET8-Day-2\\paradaya-fullstack-NET8-Day-2\\WebAppMVC.csproj",
+        "packagesPath": "C:\\Users\\ThinkPad\\.nuget\\packages\\",
+        "outputPath": "C:\\paradaya\\paradaya-fullstack-NET8-Day-2\\paradaya-fullstack-NET8-Day-2\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ThinkPad\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

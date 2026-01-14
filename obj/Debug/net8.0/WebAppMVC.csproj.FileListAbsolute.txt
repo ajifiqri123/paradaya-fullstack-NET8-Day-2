@@ -1,0 +1,71 @@
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\appsettings.Development.json
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\appsettings.json
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\WebAppMVC.staticwebassets.runtime.json
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\WebAppMVC.exe
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\WebAppMVC.deps.json
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\WebAppMVC.runtimeconfig.json
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\WebAppMVC.dll
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\WebAppMVC.pdb
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.GeneratedMSBuildEditorConfig.editorconfig
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.AssemblyInfoInputs.cache
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.AssemblyInfo.cs
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.csproj.CoreCompileInputs.cache
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.MvcApplicationPartsAssemblyInfo.cache
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.RazorAssemblyInfo.cache
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.RazorAssemblyInfo.cs
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\staticwebassets.build.json
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\staticwebassets.development.json
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\staticwebassets\msbuild.WebAppMVC.Microsoft.AspNetCore.StaticWebAssets.props
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\staticwebassets\msbuild.build.WebAppMVC.props
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WebAppMVC.props
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WebAppMVC.props
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\staticwebassets.pack.json
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\scopedcss\bundle\WebAppMVC.styles.css
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\scopedcss\projectbundle\WebAppMVC.bundle.scp.css
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.dll
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\refint\WebAppMVC.dll
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.pdb
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.genruntimeconfig.cache
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\ref\WebAppMVC.dll
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\belajar-coding\paradaya\WebAppMVC\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.csproj.AssemblyReference.cache
+D:\belajar-coding\paradaya\WebAppMVC\obj\Debug\net8.0\WebAppMVC.csproj.Up2Date
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\appsettings.Development.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\appsettings.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\WebAppMVC.staticwebassets.runtime.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\WebAppMVC.exe
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\WebAppMVC.deps.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\WebAppMVC.runtimeconfig.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\WebAppMVC.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\WebAppMVC.pdb
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.csproj.AssemblyReference.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.GeneratedMSBuildEditorConfig.editorconfig
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.AssemblyInfoInputs.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.AssemblyInfo.cs
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.csproj.CoreCompileInputs.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.MvcApplicationPartsAssemblyInfo.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.RazorAssemblyInfo.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.RazorAssemblyInfo.cs
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.sourcelink.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\staticwebassets.build.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\staticwebassets.development.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\staticwebassets\msbuild.WebAppMVC.Microsoft.AspNetCore.StaticWebAssets.props
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\staticwebassets\msbuild.build.WebAppMVC.props
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.WebAppMVC.props
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.WebAppMVC.props
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\staticwebassets.pack.json
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\scopedcss\bundle\WebAppMVC.styles.css
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\scopedcss\projectbundle\WebAppMVC.bundle.scp.css
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.csproj.Up2Date
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\refint\WebAppMVC.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.pdb
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\WebAppMVC.genruntimeconfig.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\paradaya-fullstack-NET8-Day-2\obj\Debug\net8.0\ref\WebAppMVC.dll
